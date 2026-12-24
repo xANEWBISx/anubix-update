@@ -1,7 +1,7 @@
 {
-  "version": "2.2.1",
+  "version": "3.0.0",
   "url": "https://discord.gg/aVK7rxdQN2",
-  "notes": "• Automatic settings saves now run in the background, keeping the interface responsive during disk writes.\n• Recoil status updates can display without waiting for automatic saves.\n• Fixed short freezes caused by slow saves. The interruptions previously observed during gameplay did not recur in testing.",
-  "notes_en": "• Automatic settings saves now run in the background, keeping the interface responsive during disk writes.\n• Recoil status updates can display without waiting for automatic saves.\n• Fixed short freezes caused by slow saves. The interruptions previously observed during gameplay did not recur in testing.",
-  "notes_ro": "• Setările se salvează automat în fundal, iar interfața rămâne receptivă în timpul scrierii pe disc.\n• Informațiile din meniul Recoil se pot actualiza fără să aștepte finalizarea salvării automate.\n• Au fost corectate blocajele scurte cauzate de salvările lente. În test, întreruperile observate anterior în timpul jocului nu s-au mai repetat."
+  "notes": "🚀 anubiXmacro V3 is officially available!\n\n• A new generation of anubiXmacro has arrived.\n• Upgrade now to the latest version.\n• Join our official Discord server to download V3, discover what's new and receive support.\n\nThank you for being part of our community!\n🎄 Merry Christmas & Happy Holidays!",
+  "notes_en": "🚀 anubiXmacro V3 is officially available!\n\n• A new generation of anubiXmacro has arrived.\n• Upgrade now to the latest version.\n• Join our official Discord server to download V3, discover what's new and receive support.\n\nThank you for being part of our community!\n🎄 Merry Christmas & Happy Holidays!",
+  "notes_ro": "🚀 anubiXmacro V3 este disponibil oficial!\n\n• O nouă generație anubiXmacro a sosit.\n• Actualizează acum la cea mai recentă versiune.\n• Accesează serverul nostru oficial de Discord pentru a descărca V3, a descoperi noutățile și a beneficia de asistență.\n\nÎți mulțumim că faci parte din comunitatea noastră!\n🎄 Crăciun fericit și sărbători fericite!"
 }
